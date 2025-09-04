@@ -8,7 +8,7 @@ This project is a simple **Flask-based web application** for ACEest Fitness & Gy
 
 ### Clone the Repository  
 ```bash
-git clone https://github.com/AnilDora/DevopsAssignment1ACEest_Fitness-Gym.git
+git clone https://github.com/vivekanand2024tm93177/gym.git
 cd DevopsAssignment1ACEest_Fitness-Gym
 ```
 
